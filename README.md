@@ -384,6 +384,7 @@ A collection of libraries and drivers for seamless database access and interacti
 - [Records](https://github.com/kennethreitz-archive/records) - SQL queries to databases via Python syntax.
 - [Dataset](https://github.com/pudo/dataset) - JSON-like interface for working with SQL databases.
 - [SQLGlot](https://github.com/tobymao/sqlglot) - A no-dependency SQL parser, transpiler, and optimizer for Python.
+- [NoctHost Database Config Generator](https://nocthost.com/tools/database-config-generator) - Free browser-based configuration generator for PostgreSQL, MySQL, and MariaDB tailored to server hardware and workload.
 
 [⬆ back to contents](#contents)
 
